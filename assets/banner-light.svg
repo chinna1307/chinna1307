@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="196" viewBox="0 0 880 196" fill="none" role="img" aria-label="Yeggadi Chinna — Java Backend Engineer and Software Engineer Candidate">
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="880" y2="196" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#f1f5f9"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <radialGradient id="glow-light" cx="82%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.10"/>
+      <stop offset="55%" stop-color="#059669" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#f8fafc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line-l" x1="0" y1="0" x2="220" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <pattern id="grid-light" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#cbd5e1" stroke-width="0.6" stroke-opacity="0.7"/>
+    </pattern>
+    <clipPath id="card-clip-l">
+      <rect x="1" y="1" width="878" height="194" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#card-clip-l)">
+    <rect x="0" y="0" width="880" height="196" fill="url(#bg-light)"/>
+    <rect x="460" y="0" width="420" height="196" fill="url(#grid-light)"/>
+    <rect x="0" y="0" width="880" height="196" fill="url(#glow-light)"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#accent-line-l)"/>
+
+    <!-- Subtle architectural node graphic on right -->
+    <g stroke="#94a3b8" stroke-width="1" opacity="0.65">
+      <line x1="650" y1="112" x2="718" y2="78"/>
+      <line x1="718" y1="78" x2="788" y2="108"/>
+      <line x1="718" y1="78" x2="758" y2="146"/>
+      <line x1="650" y1="112" x2="692" y2="152"/>
+      <line x1="692" y1="152" x2="758" y2="146"/>
+      <line x1="788" y1="108" x2="826" y2="144"/>
+      <line x1="788" y1="108" x2="824" y2="62"/>
+    </g>
+    <circle cx="650" cy="112" r="4" fill="#2563eb" fill-opacity="0.85"/>
+    <circle cx="718" cy="78" r="5" fill="#059669" fill-opacity="0.9"/>
+    <circle cx="788" cy="108" r="4" fill="#3b82f6" fill-opacity="0.8"/>
+    <circle cx="758" cy="146" r="3.5" fill="#64748b"/>
+    <circle cx="692" cy="152" r="3" fill="#64748b"/>
+    <circle cx="826" cy="144" r="3" fill="#2563eb" fill-opacity="0.65"/>
+    <circle cx="824" cy="62" r="3" fill="#059669" fill-opacity="0.65"/>
+
+    <!-- Eyebrow -->
+    <text x="44" y="54" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="500" letter-spacing="1.4">B.TECH CSE &apos;27  &#183;  PUTTUR, INDIA  &#183;  @CHINNA1307</text>
+
+    <!-- Main Name -->
+    <text x="44" y="102" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.6">Yeggadi Chinna</text>
+
+    <!-- Accent underline -->
+    <rect x="44" y="118" width="92" height="3" rx="1.5" fill="url(#accent-line-l)"/>
+
+    <!-- Tagline -->
+    <text x="44" y="150" fill="#334155" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">Java Backend Engineer  &#183;  Spring Boot  &#183;  Distributed Systems  &#183;  Spring AI</text>
+
+    <!-- Availability pill -->
+    <g transform="translate(620, 32)">
+      <rect x="0" y="0" width="216" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <circle cx="18" cy="14" r="4" fill="#16a34a"/>
+      <text x="31" y="18.2" fill="#1e293b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.8" font-weight="600">Open to 2027 SWE Roles</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="878" height="194" rx="14" stroke="#cbd5e1" stroke-width="1"/>
+</svg>
